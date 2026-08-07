@@ -334,39 +334,21 @@ RFM-Customer-Segmentation-PowerBI
 
 
 
-\## Customer Value Overview
+## Customer Value Overview
 
+<img src="Screenshots/RFM_Customer_Segmentation_1.jpg" width="900">
 
+---
 
-!\[Customer Value Overview](Screenshots/RFM\_Customer\_Segmentation\_1.jpg)
+## Revenue Contribution Analysis
 
+<img src="Screenshots/RFM_Customer_Segmentation_2.jpg" width="900">
 
+---
 
-\---
+## At-Risk Customer Analysis
 
-
-
-\## Revenue Contribution Analysis
-
-
-
-!\[Revenue Contribution Analysis](Screenshots/RFM\_Customer\_Segmentation\_2.jpg)
-
-
-
-\---
-
-
-
-\## At-Risk Customer Analysis
-
-
-
-!\[At-Risk Customer Analysis](Screenshots/RFM\_Customer\_Segmentation\_3.jpg)
-
-
-
-\---
+<img src="Screenshots/RFM_Customer_Segmentation_3.jpg" width="900">
 
 
 
